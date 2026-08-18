@@ -1,0 +1,19 @@
+
+
+
+for(let number = 1; number <= 100; number++){
+    
+    if(number % 3 == 0 && number % 5 == 0 && number % 7 == 0){
+    
+    console.log("hello/world/orion");
+    }
+    
+    else{
+         number %= 10;
+         
+         console.log(number + " ");
+         
+         number /= 10;
+           
+    }
+    
