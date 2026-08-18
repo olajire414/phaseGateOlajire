@@ -1,4 +1,4 @@
-public class Question2{
+public class Question2 {
 
 public static char letterGrade(char score1,char score2,char score3){
 
@@ -33,6 +33,8 @@ else if (averageScore <= 60 && averageScore < 70){
  else {
  System.out.println("invalid input");
  
+ 
+ }
  
  }
  
