@@ -35,9 +35,9 @@ public class LogAppFunction{
     
     Scanner input = new Scanner(System.in);
     
-    boolean run = true;
     
-    while(true){ 
+    
+    
     
     
     String welcome = """
@@ -52,13 +52,19 @@ public class LogAppFunction{
        
     """;
     
+    
     System.out.println(welcome);
+    
+    boolean run = true;
+    
+    while(true){ 
     
     int menuChoice = input.nextInt();
     
     switch(menuChoice){
     
     case 1: System.out.println("Deposit");
+           
             
             break;
             
@@ -70,7 +76,8 @@ public class LogAppFunction{
             
     case 4: 
        
-        run = false;
+         run = false;
+        
          System.out.println("Exiting Application");
             break;
         
@@ -86,15 +93,8 @@ public class LogAppFunction{
     
     
     
-    
-    
-    
-    
-    
-    
-    
-    
     }
-
+    
+   
 
 }
