@@ -31,12 +31,12 @@ public static int [] sumArrays(int [] numbers1,int [] numbers2,int [] numbers3){
     totalSum1 += numbers1[index];           }
              
                                                                              
-       for(int secondIndex = 0; secondIndex < numbers2.length; index++){
+       for(int secondIndex = 0; secondIndex < numbers2.length; secondIndex++){
      
         totalSum2 += numbers2[secondIndex];         }
         
             
-            for(int thirdIndex = 0; thirdIndex < numbers3.length; index++){
+            for(int thirdIndex = 0; thirdIndex < numbers3.length; thirdIndex++){
          
             totalSum3 += numbers3[thirdIndex];      }
             
