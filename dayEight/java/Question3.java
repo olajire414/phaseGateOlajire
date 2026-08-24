@@ -1,13 +1,17 @@
 import java.util.Arrays;
 
-public class Question1Function{
+public class Question3{
 
 
 public static void main(String[] args){
 
-int [] num = {13,7,5,9,4,3,1};
+int [] num1 = {13,7,5,9,4,3,1};
 
-int [] result = sumArrays(num);
+int [] num2 = {13,7,5,9,4,3,1};
+
+int [] num3 = {13,7,5,9,4,3,1};
+
+int [] result = sumArrays(num1,num2,num3);
 
 System.out.println(Arrays.toString(result));
 
@@ -50,6 +54,6 @@ public static int [] sumArrays(int [] numbers1,int [] numbers2,int [] numbers3){
                      
        
              
-       
+}
 
 }
