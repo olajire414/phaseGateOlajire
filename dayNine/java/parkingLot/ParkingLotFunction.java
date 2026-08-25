@@ -67,11 +67,11 @@ public static void main(String[] args) {
     public static void parkCar(int [] parkingLot, int carNumber){
 
 
-     for (int i = 0; i < parkingLot.length; i++) {
+     for (int index = 0; index < parkingLot.length; index++) {
 
-    if (parkingLot[i] == 0) {
+    if (parkingLot[index] == 0) {
 
-    parkingLot[i] = carNumber;
+    parkingLot[index] = carNumber;
 
     
 
