@@ -47,9 +47,9 @@ return fahrenheit;
 
 //5
 
-public static int getPrime(int number){
+public static boolean getPrime(int number){
 
-if(number % 2 == 1 ){
+if(number % 2 == 1){
  
  return true;
 
@@ -66,7 +66,7 @@ return false;
 
 public static int getLargest(int num1,int num2, int num3){
 
-        largest = num1;
+        int largest = num1;
         
         if (num2 > largest){
         largest = num2;
@@ -89,7 +89,7 @@ return simpleInterest;
 
 }
 
-8
+
 
 public static double getAreaOfRectangle(double length, double breath){
 
@@ -104,9 +104,20 @@ return areaOfTriangle;
 
 public static int getReverseOfNumber(int number){
 
-
-   
-       
+ int reverse = 0;
+ 
+ while ( number > 0 ){
+ 
+  int digit = number % 10;
+  
+  reverse = reverse * 10 + digit;
+  
+  number /= 10;
+  
+  
+ 
+ }
+     
         
 return reverse;
 
@@ -114,19 +125,7 @@ return reverse;
 
 //10
 
-public static String getCountOfSpecialCharacter(String sentence){
 
-
-    for(int index = number.length -1; index >= 0; index -- ){
-    
-    
-    }
-       
-        
-return ;
-
-
-}
 
 
 public static void main(String[] args){
@@ -135,9 +134,14 @@ int resultSum = getSum(2,2);
 
 System.out.println(resultSum);
 
-int resultEven = getEven(2);
+boolean resultEven = getEven(2);
 
 System.out.println(resultEven);
+
+int reverseNumber = getReverseOfNumber(1234);
+
+System.out.println(reverseNumber);
+
 
 
 

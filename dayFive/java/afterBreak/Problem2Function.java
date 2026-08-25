@@ -23,7 +23,7 @@ public static void getCountOfOneOccurrenceInArray(int [] number){
          
             multipleCounter = 0;
          
-        for(int secondIndex 0; secondIndex < number.length; secondIndex++){
+        for(int secondIndex = 0; secondIndex < number.length; secondIndex++){
      
             if(number[index] == number[secondIndex])multipleCounter += 1;
         
@@ -35,7 +35,7 @@ public static void getCountOfOneOccurrenceInArray(int [] number){
         
       
     }
-  //return singleNumber;
+  
  
 }
 
