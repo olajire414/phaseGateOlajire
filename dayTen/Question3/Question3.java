@@ -1,7 +1,12 @@
 public class Question3{
 public static void main(String[] args){
 
+int []nums = {1,2,4,4};
 
+
+boolean result = checkDistinctDigits(nums);
+
+System.out.println(result);
 
 
 }
@@ -16,7 +21,7 @@ for(int index = 0; index < numbers.length; index++){
     if(numbers[index] == numbers[index2] ) counter += 1;
            
                                             }
-                            break;
+                            
                                             }
     if(counter > 0){
         return true;
