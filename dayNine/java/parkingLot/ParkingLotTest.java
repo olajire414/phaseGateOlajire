@@ -65,7 +65,7 @@ public  class ParkingLotTest{
     int carNumber = 0;
     
     //When
-    ParkingLotFunction display = new ParkingLotFunction();
+    ParkingLotFunction remove = new ParkingLotFunction();
     
     ParkingLotFunction.displaySpace(parkingLot);
     

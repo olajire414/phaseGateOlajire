@@ -7,7 +7,7 @@ public static void main(String[] args) {
 
         int[] parkingLot = new int[20];
 
-        int choice;
+        int choice = 0;
         
        
         do {
@@ -46,7 +46,7 @@ public static void main(String[] args) {
         removeCar(parkingLot, removeNumber);
         break;
 
-    case 3:
+    case 3:  
         displaySpace(parkingLot);
         break;
 
@@ -56,9 +56,9 @@ public static void main(String[] args) {
 
     default:
         System.out.println("Invalid choice.");
-}
+           }
 
-} while (choice != 4);
+        } while (choice != 4);
 
 
 }
@@ -72,13 +72,11 @@ public static void main(String[] args) {
     if (parkingLot[index] == 0) {
 
     parkingLot[index] = carNumber;
-
-    
-
-               
+              
             }
+            break;
        }
-    System.out.println("Car parked at a slot " );
+    System.out.println("Car parked successfully" );
 
 }
 
@@ -91,8 +89,9 @@ public static void main(String[] args) {
     parkingLot[index] = 0;
               
             }
+            break;
         }
-    System.out.println( "Car removed from slot ");
+    System.out.println( "Car removed from  a slot ");
 
 
 }
@@ -104,14 +103,13 @@ public static void main(String[] args) {
             for (int index = 0; index < parkingLot.length; index++) {
 
             if (parkingLot[index] == 0) {
-            
-            System.out.println("Slot is remaining");
+                      
             }
-            
-          
+            break;
+                      
         }
         
-        
+       System.out.println("Slot is remaining"); 
     }
 
 }
