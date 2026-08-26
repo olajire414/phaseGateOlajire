@@ -2,11 +2,11 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-    public class Question1Test{
+    public class Question3Test{
 
     @Test
     
-    public void testThatIHaveAnArrayOfNumbers_CheckIfNumbersAreDistinctOrNot(){
+    public void testThatIHaveAnArrayOfNumbers_CheckIfElementssAreDistinctOrNot(){
      
      //Given  
     int [] numbers  ={1,2,3,10};
@@ -20,5 +20,7 @@ import static org.junit.jupiter.api.Assertions.*;
     
     //Check
     assertEquals(expectedResult,actualResult);
+    
+    }
     
     }
