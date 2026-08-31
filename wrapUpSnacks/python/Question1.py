@@ -1,5 +1,5 @@
 
-def getFactorial(number):
+def get_factorial(number):
     
     if(number <= 0):
         return 1
@@ -11,6 +11,6 @@ def getFactorial(number):
                   
         return factorial
     
-result = getFactorial(5)
+result = get_factorial(5)
 print(result);
 

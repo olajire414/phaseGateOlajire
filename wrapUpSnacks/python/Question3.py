@@ -1,6 +1,6 @@
 
 
-def getLcm(num1,num2):
+def get_lcm(num1,num2):
      
     
     if(num1 > num2):
@@ -14,7 +14,7 @@ def getLcm(num1,num2):
         lcm += 1;
             
     
-result = getLcm(2,4)
+result = get_lcm(2,4)
 print(result);  
 
 

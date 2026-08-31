@@ -1,17 +1,17 @@
-def getGcdivisorOfTwoNumbers(num1,num2):
+def get_gcdivisor_of_two_numbers(num1,num2):
 
-    possibleDivisor = 1
+    possible_divisor = 1
     factor = 2
      
     while factor <= num1 and factor <= num2:
         if (num1 % factor == 0 and num2 % factor == 0):
-            possibleDivisor = factor
+            possible_divisor = factor
         factor += 1
             
         
-    return possibleDivisor 
+    return possible_divisor 
         
-result = getGcdivisorOfTwoNumbers(12,18)  
+result = get_gcdivisor_of_two_numbers(12,18)  
 print(result)      
 
 
